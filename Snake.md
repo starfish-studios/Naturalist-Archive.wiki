@@ -14,7 +14,7 @@ Snakes also have a ***chance to spawn*** with one of the following in their bell
 
 | Item  | Chance  |
 | :------------: | :------------: |
-| 5%  | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c0/Rabbit%27s_Foot_JE3_BE2.png" width="20"> [Rabbit's Foot](https://minecraft.fandom.com/wiki/Rabbit%27s_Foot "Rabbit's Foot")  |
-| 10%  |  <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d0/Slimeball_JE2_BE2.png" width="20"> [Slimeball](https://minecraft.fandom.com/wiki/Slimeball "Slimeball") |
-|  15% | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e2/Feather_JE3_BE2.png" width="20"> [Feather](https://minecraft.fandom.com/wiki/Feather "Feather")  |
-|  30% | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/51/Raw_Chicken_JE3_BE3.png" width="20"> [Raw Chicken](https://minecraft.fandom.com/wiki/Raw_Chicken "Raw Chicken")  |
+|  <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c0/Rabbit%27s_Foot_JE3_BE2.png" width="20"> [Rabbit's Foot](https://minecraft.fandom.com/wiki/Rabbit%27s_Foot "Rabbit's Foot")  | 5%  |
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/d0/Slimeball_JE2_BE2.png" width="20"> [Slimeball](https://minecraft.fandom.com/wiki/Slimeball "Slimeball") |  10%  | 
+|  <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/e2/Feather_JE3_BE2.png" width="20"> [Feather](https://minecraft.fandom.com/wiki/Feather "Feather")  | 15% |
+|   <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/51/Raw_Chicken_JE3_BE3.png" width="20"> [Raw Chicken](https://minecraft.fandom.com/wiki/Raw_Chicken "Raw Chicken")  | 30% |
