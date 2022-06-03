@@ -4,6 +4,6 @@
 
 |  <center>**About**</center> |
 | ------------ |
-| Naturalist is a Minecraft mod created by Starfish Studios in 2022. It adds a wide variety of animals to bring some more life and a semi-realistic food web and ecosystem to the game. <br><br> 🚨 The **current version** of Naturalist is **v1.0.2**, available for 1.18.2. It requires the latest version of **GeckoLib and Forge.**|
+| Naturalist is a Minecraft mod created by Starfish Studios in 2022. There is a working food chain, sleep cycle, and tons of other fun behaviors, giving each animal a personality of its own. So, are you ready to venture out into the wild?  <br><br> 🚨 The **current version** of Naturalist is **v1.0.2**, available for 1.18.2. It requires the latest version of **GeckoLib and Forge.**|
 
 ⚠️ Your input is valuable to us, so if there are any **issues or suggestions,** please put them in the **Issue Tracker** or the **#bug-reports or #suggestions** channel on our **Discord.**
