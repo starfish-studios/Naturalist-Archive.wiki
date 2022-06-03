@@ -1,6 +1,6 @@
 | <center> **Snake** </center>  |
 | ------------ |
-|  <img src="https://cdn.discordapp.com/attachments/971467835790487632/982316812110790706/snakes.gif" width="200"> |
+|  <p align="center"><img src="https://cdn.discordapp.com/attachments/971467835790487632/982316812110790706/snakes.gif" width="200"> </p> |
 |  **Behavior** -- Neutral  |
 |  **Health** -- <img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12"><img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12"><img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12"><img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12"><img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12">  |
 |  **Attack Strength** --  <img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12"><img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12"><img src="https://static.wikia.nocookie.net/minecraftpocketedition/images/d/d9/Heart.png" width="12">  *(Coral Snake 2s <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/91/Poison_JE3_BE2.png"  width="20">)* |
