@@ -1,0 +1,1 @@
+This is the directory for the list of Naturalist's mobs. Below is a full list of links to every mob's personal page.
