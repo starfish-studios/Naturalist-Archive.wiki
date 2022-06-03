@@ -1,4 +1,4 @@
-<center><img src="https://cdn.discordapp.com/attachments/971467835790487632/979500018073481356/Naturalist.png" width="500"></center>
+<p align="center"><img src="https://cdn.discordapp.com/attachments/971467835790487632/979500018073481356/Naturalist.png" width="500"></p>
 
 **Welcome to the official Naturalist Wiki!** Here, you can find all if not most of the information you'll need to fully enjoy the mod.
 
