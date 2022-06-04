@@ -1,14 +1,16 @@
 ## Spawning
-Grizzly bears spawn in forest and taiga biome categories, in groups of up to 2. If there is a group, the second grizzly bear is a cub.
+**Grizzly Bears** spawn in Forests and Taiga biome types in groups of 1-2, the 2nd being a cub.
 ## Drops
-Grizzly bears always drop any item they pick up and are still holding (they cannot drop food that they have eaten, for example).
+When killed, Grizzly Bears will *only* drop the item they were holding in their mouth.
 ## Behavior
-Grizzly bears can exist in a passive or hostile state. The cubs are passive; adults are hostile when with cubs or provoked. If a cub is attacked, unless killed in one hit‌, nearby adults become hostile toward the player or mob. Attacking an adult who is near a cub also provokes other adults near the attacked adult. Cubs will follow nearby adult bears but from a distance.
+1. Grizzly Bears are Neutral mobs, but the cubs are completely Passive. Adults aggro if Players go near the cubs or if they are provoked.
+2. Attacking an adult with a cub aggros any other nearby adults.
+3. Cubs follow the parent Bear from a distance, constantly catching up.
 ### Attacking
-Grizzly bears attack nearby deer, cod, salmon, and tropical fish. If a grizzly bear is holding food, it will not attack nearby mobs or the player. 
+Grizzly Bears attack nearby Deer, Cod, Salmon, and Tropical Fish. If a Grizzly Bear is holding food, it will not attack nearby mobs or the Player. <br></br> You can take advantage of this by throwing food on the floor while they are chasing you. They will pick up the food, un-aggro for a short period to eat the food, and continue chasing you if you're still nearby.
 ### Breeding
-The player can tempt grizzly bears with salmon, cod, tropical fish, honeycomb, or sweet berries. Nearby grizzly bears will start sniffing and follow the player. Using any of these items on the bears will cause them to breed.
+The Player can lead Grizzly Bears with Salmon, Cod, Tropical Fish, Honeycomb, or Sweet Berries. Nearby Grizzly Bears will start sniffing and follow the player. <br></br> Feeding any of these items to the bears will cause them to breed.
 ### Eating
-If one of the bear's tempt items item is on the ground near a grizzly bear, it travels to the item and picks it up, and the item appears in the bear's mouth. If the bear is awake and on land, it will sit down and eat the item. Grizzly bears are also tempted by stage 5 beehives, stage 3 or 4 sweet berry bushes, and campfires that contain one of their tempt items. Upon reaching the block, they will harvest the item, pick it up, and eat it. Only adult bears can eat and harvest food.
+If there is a fully grown/full Sweet Berry Bush or Bee Nest nearby, adult Grizzly Bears seek it out while sniffing before harvesting and eating the contents. They will also steal and eat food from Campfires. <br></br> If one of the Bear's favored foods is on the ground near them, they will travel to the item and pick it up; the item will display as being held in their mouth. <br></br> If the Bear is awake and on land, it will sit down and eat the item. 
 ### Sleeping
-Grizzly bears will sleep for half the day: from 18000 to 23000 and from 28000 to 12000. A bear can sleep if it is on land and not currently angry at the player or another mob. If an adult bear is sleeping near cubs, approaching or attacking the cubs will not anger the adult bears like usual. If the player hits a sleeping adult bear, the bear will wake up and attack the player. 
+Grizzly Bears sleep for half of the day at 2 separate times, 18000-23000 ticks and 28000 to 12000 ticks. <br></br> Bears can only sleep if they are on land and not aggro'd. If an adult Bear is sleeping near cubs, approaching or attacking the cubs will not anger the adults like normal. If the Player hits a sleeping adult Bear, the Bear will wake up and attack the Player.
