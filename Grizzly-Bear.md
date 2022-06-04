@@ -1,5 +1,5 @@
 ## Spawning
-Grizzly bears spawn in forest and taiga biome categories, in groups of up to 2. If there is a group, the second grizzly bear is a cub. They harvest food from beehives, sweet berry bushes, and campfires. 
+Grizzly bears spawn in forest and taiga biome categories, in groups of up to 2. If there is a group, the second grizzly bear is a cub.
 ## Drops
 Grizzly bears always drop any item they pick up and are still holding (they cannot drop food that they have eaten, for example).
 ## Behavior
