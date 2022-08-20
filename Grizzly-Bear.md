@@ -2,6 +2,10 @@
 **Grizzly Bears** spawn in Forests and Taiga biome types in groups of 1-2, the 2nd being a cub.
 ## Drops
 When killed, Grizzly Bears will *only* drop the item they were holding in their mouth.
+
+They can also be sheared for **Bear Fur**, but be careful! They will aggro when sheared.
+
+Bear Fur can be used to craft a **Teddy Bear**, which can be placed or held. When entering a bed holding one, it will allow you to **sleep while monsters are nearby.**
 ## Behavior
 1. Grizzly Bears are Neutral mobs, but the cubs are completely Passive. Adults aggro if Players go near the cubs or if they are provoked.
 2. Attacking an adult with a cub aggros any other nearby adults.
