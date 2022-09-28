@@ -1,4 +1,3 @@
-# Naturalist Suggestion Guide
 If you can find it in a commonly known children’s book about animals, it is usually acceptable.
 
 When brainstorming for a new animal, **follow the 3 R’s: Readable, Recognizable, and Real.**
