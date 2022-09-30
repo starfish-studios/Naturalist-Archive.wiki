@@ -1,3 +1,5 @@
+### THIS ARTICLE ONLY APPLIES IF YOU ARE USING FORGE 1.19! IF YOU ARE USING FORGE 1.18 OR ANY FABRIC VERSION OF THE MOD, YOU DO NOT NEED TO DO THIS!
+
 ### 
 In 1.19, Forge changed how mods can add mobs to biomes. Configuring mob spawns can no longer be done in a normal config file, it must be done by creating a datapack. As always, if you need help with this, feel free to join our Discord server and ask a question: [https://discord.gg/starfishstudios](https://discord.gg/starfishstudios)
 
